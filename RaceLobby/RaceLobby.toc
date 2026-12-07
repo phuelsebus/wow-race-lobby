@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: |cffff8f29Mirage Raceway|r
+## Notes: Race lobby: roll a destination, 10 second countdown, first to arrive wins. /mirage
+## Version: 0.2.0
+## SavedVariables: RaceLobbyDB
+
+Core.lua
+Theme.lua
+Comm.lua
+DestinationData.lua
+Destinations.lua
+Recorder.lua
+Race.lua
+Ledger.lua
+UI.lua
+Board.lua
+Minimap.lua
