@@ -1,7 +1,7 @@
 -- RaceLobby – Kern: Namespace, Hilfsfunktionen, Positionen, Events, Slash-Befehle
 local ADDON, ns = ...
 
-ns.VERSION = "0.2.0"
+ns.VERSION = "0.3.0"
 ns.PROTO = 5             -- Protokollversion; Clients mit anderer Version werden ignoriert
 ns.PREFIX = "RaceLobby1"     -- Addon-Nachrichten-Präfix (max. 16 Zeichen)
 ns.handlers = {}             -- Nachrichtentyp -> function(sender, ...)
